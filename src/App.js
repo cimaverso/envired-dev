@@ -65,13 +65,11 @@ export default function App() {
       >
         <div className="flex flex-col items-center mb-4">
           <img
-            src="https://enviredtunja.com/wp-content/uploads/2025/04/cropped-lOGO.png"
+            src="https://enviredtunja.com/wp-content/uploads/2025/08/logo_envired.png"
             alt="Logo"
             className="w-32 h-auto mb-2"
           />
-          <h1 className="text-2xl font-bold text-center">
-            Seguimiento de Envíos
-          </h1>
+          <h1 className="text-2xl font-bold text-center">Sigue tu envio</h1>
         </div>
 
         <div className="flex gap-2 mb-6">
@@ -80,6 +78,11 @@ export default function App() {
             placeholder="Número de guía"
             value={guia}
             onChange={(e) => setGuia(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter") {
+                handleSubmit();
+              }
+            }}
           />
           <button
             className="bg-blue-600 text-white px-4 py-2 rounded"
