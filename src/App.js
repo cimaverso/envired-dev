@@ -11,7 +11,6 @@ import {
   Home,
   Info,
   Weight,
-  DollarSign,
 } from "lucide-react";
 
 export default function App() {
